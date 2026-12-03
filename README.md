@@ -64,6 +64,7 @@ If this saved you time, please star the repo and share it with another freelance
 
 Made by **ABM MAHI**
 - Email: abmmahi@yahoo.com
+- GitHub: [@abmmahi](https://github.com/abmmahi)
 
 Feel free to reach out for feedback, suggestions, or collaboration.
 
